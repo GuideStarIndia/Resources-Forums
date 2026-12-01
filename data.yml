@@ -28,16 +28,21 @@
   url: http://ccss.jhu.edu/wp-content/uploads/downloads/2012/10/India_SatelliteAccount_2007-2010.pdf
   categories: [NPO Sector Studies]
 
-- name: Doing Good Index, 2024 (Open Now)
+- name: Doing Good Index, 2024 Report
   description: Link to take the DGI 2024 Survey
-  url: https://www.surveymonkey.com/r/DGI-India-2024
+  url: https://caps.org/research/doing-good-index-2024-examining-the-readiness-of-asias-social-sectors-to-thrive/
   categories: [NPO Sector Studies]
 
 - name: Doing Good Index, 2022 Report
   description: Doing Good Index Report of 2022
-  url: https://doinggoodindex.caps.org
+  url: https://caps.org/research/doing-good-index-2022/
   categories: [NPO Sector Studies]
 
+- name: Doing Good Index, 2026 (Open Now)
+  description: Doing Good Index Report of 2026
+  url: https://doinggoodindex.caps.org/
+  categories: [NPO Sector Studies]
+  
 - name: Darpan(NITI Aayog)
   description: The registry of NPOs maintained by NITI Aayog. NPOs with FCRA and those taking government funding are required to register and update their profiles.
   url: "http://ngodarpan.gov.in/index.php/home"
