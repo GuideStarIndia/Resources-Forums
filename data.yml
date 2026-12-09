@@ -1,16 +1,6 @@
-- name: NPO Sector Survey, Phase II (Open now)
-  description: Link to take the NPO Survey 2022 - 23
-  url: https://www.surveymonkey.com/r/NPOsurvey2022-GSI
-  categories: [NPO Sector Studies]
-
-- name: NPO Survey 2022-23- Preliminary Results
+- name: 1. NPO Survey 2022-23- (Preliminary Results, part of India's Million Missions Report)
   description: Prelimnary findings of the NPO Survey from Phase I of NPO Survey 2022 - 23
-  url: https://guidestarindia.org.in/India_CSO_Reports.aspx
-  categories: [NPO Sector Studies]
-
-- name: NPO Sector Contribution to GDP
-  description: Chapter on Macroeconomic Contribution of NPO Sector to Indian Economy 
-  url: Chapter on Macroeconomic Contribution of NPO Sector to Indian Economy 
+  url: https://docs.google.com/forms/d/e/1FAIpQLScuVx6wL7U3biVxrrzNKMZIm5wpSk6cWVVndfMTvNUBWO_atg/viewform
   categories: [NPO Sector Studies]
 
 - name: Jaipur Litfest Launch Event Video
