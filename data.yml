@@ -68,34 +68,34 @@
   categories: [Statutory Reporting]
   tags: [CC]
 
-- name: About GuideStar India Certification
-  description: What is GuideStar India Certification, types, benefits, process
-  url: "http://www.guidestarindia.org/SiteImages/Certifications/GSICertificationBrochure.pdf"
+- name: 1. About GuideStar India
+  description: GuideStar India is India’s largest and most reliable NPO information repository. Our portal GuideStarIndia is India's most exhaustive, fully searchable database of reliable and comparable information on over 21,600+ NPOs.
+  url: "https://guidestarindia.frappe.cloud/files/GuideStar_India_Brochure.pdf"
   categories: [GuideStar India Certification]
 
-- name: Certified NGOs with Active Certification List
-  description: Full list of GuideStarIndia Platinum, Gold and Silver Certified NGOs with Active Certification Status
-  url: "https://guidestarindia.org.in/SiteImages/Certifications/GuideStarIndiaPlatinumGoldSilverCertifiedNGOswithActiveCertificationStatus.pdf"
+- name: 2. List of Certified NPOs 
+  description: NPOs certified as Platinum, Gold, Silver, Bronze+, Bronze. 
+  url: "https://guidestarindia.org/search?advancedSearchTab=%22Trust%20and%20Transparency%20Level%22"
   categories: [GuideStar India Certification]
 
-- name: KYC Verified NGOs with Active Certification Status
-  description: Full list of  KYC NGOs with Active Certification Status
-  url: "https://guidestarindia.org.in/SiteImages/Certifications/GuideStarIndiaKYCVerifiedNGOswithActiveCertificationStatus.pdf"
+- name: 3. To apply for Certification 
+  description: Expression of Interest in Capacity Building and Greater Transparency & Public Accountability. Before applying for certification, you should be registered on GuideStar India. If you are not registered, please register at https://www.guidestarindia.org/register-npo
+  url: "https://docs.google.com/forms/d/e/1FAIpQLScNQVVny4tTuTYXYwyUSaLpkmaJPc36F3OoYLLq10BqFgighQ/viewform"
   categories: [GuideStar India Certification]
 
-- name: Platinum Certified NGOs
-  description: Full list of Platinum Cerified NGOs
-  url: "https://guidestarindia.org.in/SiteImages/Certifications/GuideStarIndiaCertifiedPlatinumList.pdf"
+- name: 4. Platinum Certified NPOs
+  description: Full list of Platinum Cerified NPOs.
+  url: "https://guidestarindia.org/search?AdvancedSearch=%7B%22indicator%22%3A%22platinum%22%7D"
   categories: [GuideStar India Certification]
 
-- name: Gold/ Silver Certified NGOs
-  description: Full list of Gold/ Silver Certified NGOs
-  url: "https://guidestarindia.org.in/SiteImages/Certifications/GuideStarIndiaCertifiedGoldandSilverList.pdf"
+- name: 5. Gold/ Silver/ Bronze+ Certified NPOs
+  description: Full list of Gold/ Silver/ Bronze+ Certified NPOs.
+  url: "https://guidestarindia.org/search?AdvancedSearch=%7B%22indicator%22%3A%22gold%2C%20silver%2C%20Bronze%20under%20review%20for%20higher%20certification%22%7D"
   categories: [GuideStar India Certification]
 
-- name: KYC Verified NGOs
-  description: Full list of KYC Verified NGOs
-  url: "https://guidestarindia.org.in/SiteImages/Certifications/GuideStarIndiaCertifiedTransparencyKeyList.pdf"
+- name: 6. Bronze Certified NPOs
+  description: Full list of Bronze Certified NPOs.
+  url: "https://guidestarindia.org/search?AdvancedSearch=%7B%22indicator%22%3A%22bronze%22%7D"
   categories: [GuideStar India Certification]
 
 - name: "1 - Introduction to Social Stock Exchange (SSE)"
