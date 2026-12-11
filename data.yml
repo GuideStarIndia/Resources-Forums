@@ -1,39 +1,44 @@
-- name: 1. NPO Survey 2022-23 - (Preliminary Results, part of India's Million Missions Report)
-  description: Prelimnary findings of the NPO Survey from Phase I of NPO Survey 2022 - 23
+- name: 1. NPO Sector Survey 2022-23 - (Preliminary Results) Part of India's Million Missions Report
+  description: Read the Preliminary findings of the NPO Survey.
   url: https://docs.google.com/forms/d/e/1FAIpQLScuVx6wL7U3biVxrrzNKMZIm5wpSk6cWVVndfMTvNUBWO_atg/viewform
   categories: [NPO Sector Studies]
 
-- name: 2. Jaipur Litfest Launch Event Video
-  description: Video of the launch event at the Jaipur Literature Festival in January 2023
+- name: 2. India's Million Missions Report Launch at Jaipur Litfest  
+  description: Watch the launch event at the Jaipur Literature Festival in January 2023. Introduction by Mathew Cherian, Sector presentation by Deval Sanghavi and Pushpa Aman Singh Ankur Sarin, Jesim Pais and Vandana Shiva in conversation with Sanjoy K Roy, Launch by Shombi Sharp, Gayatri Lobo.
   url: https://youtu.be/T45SybYVa10?si=NrkkboA341rJQPgL
   categories: [NPO Sector Studies]
 
-- name: 3. Changing the narrative - India's Million Missions - Panel discussion by Dasra
-  description: Discussion about the past, present and future of the Civil Society Organisations in India
+- name: 3. Pune Launch of India's Million Missions Report
+  description: Presented the findings of the Million Missions Report at Pune in July 2023.
   url: https://youtu.be/ow1frzeL-10?si=l18y925-AnjdnEUy
   categories: [NPO Sector Studies]
+  
+- name: 4. Changing the narrative - India's Million Missions - Panel discussion by Dasra
+  description: Discussion about the past, present and future of the Civil Society Organisations in India.
+  url: https://www.youtube.com/watch?v=S8MVY88R9Rk
+  categories: [NPO Sector Studies]
 
-- name: 7. MOSPI Report on Non Profit Institutions in India 2012 
-  description: Non Profit Institutions Study done by Ministry of Statistics of India. Published in 2012
+- name: 8. MOSPI Report on Non Profit Institutions in India 2012 
+  description: Non Profit Institutions Study done by Ministry of Statistics of India, Published in 2012.
   url: http://ccss.jhu.edu/wp-content/uploads/downloads/2012/10/India_SatelliteAccount_2007-2010.pdf
   categories: [NPO Sector Studies]
 
-- name: 5. Doing Good Index, 2024 Report
-  description: Doing Good Index Report of 2024
+- name: 6. Doing Good Index, 2024 Report
+  description: Examining the Readiness of Asia’s Social Sectors to Thrive.
   url: https://caps.org/research/doing-good-index-2024-examining-the-readiness-of-asias-social-sectors-to-thrive/
   categories: [NPO Sector Studies]
 
-- name: 4. Doing Good Index, 2022 Report
-  description: Doing Good Index Report of 2022
+- name: 5. Doing Good Index, 2022 Report
+  description: Assessing the Health and Well-being of Asia’s Social Sector.
   url: https://caps.org/research/doing-good-index-2022/
   categories: [NPO Sector Studies]
 
-- name: 6. Doing Good Index, 2026 Report
-  description: Doing Good Index Report of 2026
+- name: 7. Doing Good Index, 2026 Report
+  description: Aligning Systems to Strengthen Asia’s Social Sectors.
   url: https://doinggoodindex.caps.org/
   categories: [NPO Sector Studies]
   
-- name: Darpan(NITI Aayog)
+- name: Darpan (NITI Aayog)
   description: The registry of NPOs maintained by NITI Aayog. NPOs with FCRA and those taking government funding are required to register and update their profiles.
   url: "http://ngodarpan.gov.in/index.php/home"
   categories: [Statutory Reporting]
