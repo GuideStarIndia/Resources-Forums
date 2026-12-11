@@ -38,31 +38,31 @@
   url: https://doinggoodindex.caps.org/
   categories: [NPO Sector Studies]
   
-- name: Darpan (NITI Aayog)
+- name: 5. Darpan (NITI Aayog)
   description: The registry of NPOs maintained by NITI Aayog. NPOs with FCRA and those taking government funding are required to register and update their profiles.
   url: "http://ngodarpan.gov.in/index.php/home"
   categories: [Statutory Reporting]
   tags: [Darpan]
 
-- name: Income Tax
+- name: 1. Income Tax
   description: The Income Tax Department is a government agency undertaking direct tax collection of the Government of India. It functions under the Department of Revenue of the Ministry of Finance.
-  url: "https://incometaxindiaefiling.gov.in/"
+  url: "https://eportal.incometax.gov.in/iec/foservices/#/login"
   categories: [Statutory Reporting]
   tags: [IT]
 
-- name: FCRA
+- name: 2. FCRA
   description: Official online portal for registration and management of Foreign Contribution (Regulation) Act (FCRA) activities in India.
-  url: "https://fcraonline.nic.in/home/index.aspx"
+  url: "https://www.fcraonline.gov.in/"
   categories: [Statutory Reporting]
   tags: [FCRA]
 
-- name: Maharashtra Charity Commissioner
+- name: 3. Maharashtra Charity Commissioner
   description: The Charity Commissioner of Maharashtra is the regulator of public trusts in the state of Maharashtra, India. The office of the Charity Commissioner is located in Mumbai.
   url: "https://charity.maharashtra.gov.in/en-us/"
   categories: [Statutory Reporting]
   tags: [CC]
 
-- name: Gujarat Charity Commissioner
+- name: 4. Gujarat Charity Commissioner
   description: The Charity Commissioner of Gujarat is the regulator of public trusts in the state of Gujarat, India. The office of the Charity Commissioner is located in Ahmedabad.
   url: "https://charitycommissioner.gujarat.gov.in/"
   categories: [Statutory Reporting]
